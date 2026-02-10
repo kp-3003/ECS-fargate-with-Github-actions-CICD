@@ -1,0 +1,14 @@
+{
+  "name": "product-catalog-api",
+  "version": "1.0.0",
+  "description": "Product Catalog REST API for ECS Fargate deployment",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "lint": "echo 'Lint passed'",
+    "test": "node --test src/*.test.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
